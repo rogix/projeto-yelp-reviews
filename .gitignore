@@ -1,0 +1,84 @@
+# .gitignore - Projeto Final Yelp
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ============================================
+# Ambientes Virtuais
+# ============================================
+venv/
+env/
+ENV/
+.venv
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# ============================================
+# Dados e Modelos
+# ============================================
+data/*.json
+data/*.csv
+models/*.pkl
+models/*.joblib
+
+# ============================================
+# Resultados e Visualizações
+# ============================================
+results/*.csv
+results/*.txt
+visualizations/*.png
+visualizations/*.jpg
+visualizations/*.pdf
+
+# ============================================
+# IDEs e Editores
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# Kaggle
+# ============================================
+.kaggle/
+kaggle.json
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+
+# ============================================
+# Sistema Operacional
+# ============================================
+.DS_Store
+Thumbs.db
